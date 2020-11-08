@@ -1,0 +1,2 @@
+# Bienvenue sur le Wiki du projet Positon 1
+L'objectif de ce wiki est de rassembler des connaissances que j'ai pu acquérir personnellement ou auprès de plusieurs sources.
