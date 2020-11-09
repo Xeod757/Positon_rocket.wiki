@@ -2,5 +2,6 @@ Il existe plusieurs formes d'ogive certaines sont plus performantes que d'autre 
 
 Les formes les plus communes sont les suivantes 
 ## Pointe conique
-![formula](https://render.githubusercontent.com/render/math?math=y=(2R)/Lx)
+La pointe conique est très facile à fabriquer mais elle est très peu aérodynamique
+![formula](https://render.githubusercontent.com/render/math?math=y=\frac{2R}{L}x)
 
